@@ -16,3 +16,9 @@ Route::get('/hello', function (Request $request) {
 });
 
 
+/*
+controller fuggvenyek megirasa(index, show, store, update, destroy)
+api vegpontok definiacioja
+
+api dokumentacio
+*/
